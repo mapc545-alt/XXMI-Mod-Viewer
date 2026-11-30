@@ -1,6 +1,9 @@
 
 # XXMI-Mod-
-用于查看已安装的xxmi mod内置的具体切换键（swap key）
+用于查看已安装的xxmi mod内置的具体切换键（swap key）和目录
+
+支持明日方舟：终末地等游戏Mod
+
 <img width="1440" height="900" alt="grid" src="https://github.com/user-attachments/assets/acff37bd-3840-4fb8-ada9-605336d60b0d" />
 
 XXMI MOD 查看器 - 使用说明
