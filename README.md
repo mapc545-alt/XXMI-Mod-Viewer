@@ -2,9 +2,10 @@
 # XXMI-Mod-Viewer
 用于查看已安装的xxmi mod内置的具体切换键（swap key）和目录
 
-支持明日方舟：终末地等游戏Mod
+主要支持明日方舟：终末地游戏Mod，在设置界面可获取终末地在线库的角色立绘，并为无预览图的Mod添加立绘。其他游戏只可识别本地Mod。
 
-<img width="1440" height="900" alt="grid" src="https://github.com/user-attachments/assets/acff37bd-3840-4fb8-ada9-605336d60b0d" />
+<img width="1440" height="942" alt="image" src="https://github.com/user-attachments/assets/b6d6bb36-3386-4533-b668-2773f4f5a84a" />
+
 
 XXMI MOD 查看器 - 使用说明
 ============================
